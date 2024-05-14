@@ -27,7 +27,7 @@ To use wand, you need to configure it. A blank wand cannot transform to anything
 
 2. Put any tools, weapons that you want Wand to transform to into the menu. 
 3. If you want to destroy the tool, click the red cross on the right side of the screen. (This picture comes from previous version so there is no red cross)
-4. You can also put a crystal into the menu, sou you can configure it without using a TCT
+4. You can also put a [crystal](https://github.com/ofts-cqm/ToolAssembly/wiki/Tool-Crystal) into the menu, sou you can configure it without using a TCT
 
 ### Auto Switch
 Wand will automatically switch to the most suitable tool when you use it according to the situation
