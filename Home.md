@@ -16,16 +16,16 @@ This mod adds a <strike>Swiss Army Knife</strike> wand that can transform to eve
 - [Wizard's 8-heart event (aka "Event")](https://github.com/ofts-cqm/ToolAssembly/wiki/Wizard-8%E2%80%90Heart-Event)
 
 ## New Shops:
-- Wizard Wand Shop (aka "Wizard Shop")
+- [Wizard's Wand Shop (aka "Wizard Shop")](https://github.com/ofts-cqm/ToolAssembly/wiki/Wizard-Wand-Shop)
 
 ## Modified Vanilla Features:
-- New items sell in Adventure's Guild^
-- New decoration of Wizard Shop
+- New items sell in Adventure's Guild^ (still editing)
+- New decoration of Wizard Shop (still editing)
 
 ## Settings:
-- Key binds
-- Story Mode
-- Other settings
+- Key binds (still editing)
+- Story Mode (still editing)
+- Other settings (still editing)
 
 ***
 
