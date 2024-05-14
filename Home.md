@@ -1,4 +1,11 @@
 # Welcome to the Tool Assembly wiki!
+***
+
+**Tired of having so many tools in your inventory? Use Tool Assembly! A wand that can transform to every tool! All in one!**
+
+This mod adds a <strike>Swiss Army Knife</strike> wand that can transform to every tool to the game, so you don't need to carry so many tools. 
+
+***
 
 ## New Items:
 - Tool Assembly (aka "Wand")
@@ -6,6 +13,24 @@
 - Tool Crystal (aka "Crystal")
 
 ## New Events:
-- Wizard 8-heart event*
+- Wizard 8-heart event* (aka "Event")
 
-*Features with '\*' will only be enabled if Story Mode is enabled*
+## New Shops:
+- Wizard Wand Shop (aka "Wizard Shop")
+
+## Modified Vanilla Features:
+- New items sell in Adventure's Guild^
+- New decoration of Wizard Shop
+
+***
+
+### Fun Fact
+﻿If you somehow look at my code, you will find that I added a...LOCATION! yes a location. You may think, huh, how is tool related to location? Well, in fact, tool IS related to location! And I think the location's name is very self-explanatory!
+
+﻿By the way, the name of the location is:
+- aVeryVeryStrangeFourDimentionalSpaceThatStoresPlayersToolsStoredInToolAssemblyBecauseIDontKnowHowToSerizeTheDatasSoIDescideToLetTheGameItselfStoreTheDataForMeHaHaHaIAmSoSmart
+
+### Note:
+
+- \*Features with '\*' will only be enabled if Story Mode is enabled, 
+- \^Features with '\^' will only be enabled if Story Mode is disabled
