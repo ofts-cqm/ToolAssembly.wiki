@@ -11,7 +11,7 @@ A TCT basically is a table to configure [wand](https://github.com/ofts-cqm/ToolA
 ## How to use
 ### Obtaining
 - You will get one for free when the save is created (can be disabled)
-- You can buy one from Adventure's Guild if Story Mode is disabled
+- You can craft one using chest + wood + iron bar
 - You can buy one from Wizard if Story Mode is enabled
 - You can obtain one by typing debug f toolconfig in your console by cheating
 ### Usage
