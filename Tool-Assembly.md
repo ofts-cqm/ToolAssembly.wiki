@@ -14,16 +14,18 @@ A wand is a all-in-one tool. It can save many inventory slots for you.
 Each Wand will have an Inventory stores all tools it can transform to. This is inventory may be called "inv" for short. 
 
 ## How to use:
+### Obtaining
+- You can buy one from Adventure's Guild if Story Mode is disabled
+- You can buy one from Wizard if Story Mode is enabled
+- You can obtain one by typing ```debug f toolass``` in your console by cheating
+
 ### Configure
 To use wand, you need to configure it. A blank wand cannot transform to anything. 
 1. Click a TCT or the TCT provided by Wizard. A chest-liked menu will pop up. 
 <img width="959" alt="4" src="https://github.com/ofts-cqm/ToolAssembly/assets/139603644/f255eaf1-0105-46c5-b6ca-0f7ee6796696">
 
-
-![TCT menu](staticdelivery.nexusmods.com/mods/1303/images/23872/23872-1715379953-1113720633.png)
-
 2. Put any tools, weapons that you want Wand to transform to into the menu. 
-3. If you want to destroy the tool, click the red cross on the right side of the screen. 
+3. If you want to destroy the tool, click the red cross on the right side of the screen. (This picture comes from previous version so there is no red cross)
 4. You can also put a crystal into the menu, sou you can configure it without using a TCT
 
 ### Auto Switch
