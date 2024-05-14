@@ -24,13 +24,13 @@ This mod adds a <strike>Swiss Army Knife</strike> wand that can transform to eve
 
 ***
 
-### Fun Fact
+## Fun Fact
 ﻿If you somehow look at my code, you will find that I added a...LOCATION! yes a location. You may think, huh, how is tool related to location? Well, in fact, tool IS related to location! And I think the location's name is very self-explanatory!
 
 ﻿By the way, the name of the location is:
 - aVeryVeryStrangeFourDimentionalSpaceThatStoresPlayersToolsStoredInToolAssemblyBecauseIDontKnowHowToSerizeTheDatasSoIDescideToLetTheGameItselfStoreTheDataForMeHaHaHaIAmSoSmart
 
-### Note:
+## Note:
 
 - \*Features with '\*' will only be enabled if Story Mode is enabled, 
 - \^Features with '\^' will only be enabled if Story Mode is disabled
