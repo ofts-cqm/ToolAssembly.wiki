@@ -11,6 +11,7 @@ A Crystal basically is something allows you to config [wand](https://github.com/
 - You can buy one from Adventure's Guild if Story Mode is disabled
 - You can buy one from Wizard if Story Mode is enabled
 - You can obtain one by typing ```debug f toolcrys``` in your console by cheating
+- Wizard will give you one for free during his [8-heart event](https://github.com/ofts-cqm/ToolAssembly/wiki/Wizard-8%E2%80%90Heart-Event)!
 ### Usage
 - Put this item into a [wand's inv](https://github.com/ofts-cqm/ToolAssembly/wiki/Tool-Assembly#inv). 
 
