@@ -15,13 +15,14 @@ Each Wand will have an Inventory stores all tools it can transform to. This is i
 
 ## How to use:
 ### Obtaining
+- You will get one for free when the save is created (can be disabled)
 - You can buy one from Adventure's Guild if Story Mode is disabled
 - You can buy one from Wizard if Story Mode is enabled
 - You can obtain one by typing ```debug f toolass``` in your console by cheating
 
 ### Configure
 To use wand, you need to configure it. A blank wand cannot transform to anything. 
-1. Click a TCT or the TCT provided by Wizard. A chest-liked menu will pop up. 
+1. Click a [TCT](https://github.com/ofts-cqm/ToolAssembly/wiki/Tool-Config-Table) or the TCT provided by Wizard. A chest-liked menu will pop up. 
 <img width="959" alt="4" src="https://github.com/ofts-cqm/ToolAssembly/assets/139603644/f255eaf1-0105-46c5-b6ca-0f7ee6796696">
 
 2. Put any tools, weapons that you want Wand to transform to into the menu. 
