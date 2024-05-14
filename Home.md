@@ -9,7 +9,7 @@ This mod adds a <strike>Swiss Army Knife</strike> wand that can transform to eve
 
 ## New Items:
 - [Tool Assembly (aka "Wand")](https://github.com/ofts-cqm/ToolAssembly/wiki/Tool-Assembly)
-- Tool Config Table (aka "TCT")
+- [Tool Config Table (aka "TCT")](https://github.com/ofts-cqm/ToolAssembly/wiki/Tool-Config-Table)
 - Tool Crystal (aka "Crystal")
 
 ## New Events:
