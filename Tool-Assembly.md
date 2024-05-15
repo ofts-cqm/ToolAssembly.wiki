@@ -16,8 +16,8 @@ Each Wand will have an Inventory stores all tools it can transform to. This is i
 ## How to use:
 ### Obtaining
 - You will get one for free when the save is created (can be disabled)
-- You can buy one from Adventure's Guild if Story Mode is disabled
-- You can buy one from Wizard if Story Mode is enabled
+- You can buy one from [Adventure's Guild](https://github.com/ofts-cqm/ToolAssembly/wiki/Adventure's-Guild) if Story Mode is disabled
+- You can buy one from [Wizard](https://github.com/ofts-cqm/ToolAssembly/wiki/Wizard-Wand-Shop) if Story Mode is enabled
 - You can obtain one by typing ```debug f toolass``` in your console by cheating
 
 ### Configure
