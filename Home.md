@@ -19,13 +19,16 @@ This mod adds a <strike>Swiss Army Knife</strike> wand that can transform to eve
 - [Wizard's Wand Shop (aka "Wizard Shop")](https://github.com/ofts-cqm/ToolAssembly/wiki/Wizard-Wand-Shop)*
 
 ## Modified Vanilla Features:
-- New items sell in Adventure's Guild^ (still editing)
+- New items sell in [Adventure's Guild](https://github.com/ofts-cqm/ToolAssembly/wiki/Adventure's-Guild)^
 - New decoration of Wizard Shop* (still editing)
 
 ## Settings:
 - Key binds (still editing)
 - Story Mode (still editing)
 - Other settings (still editing)
+
+## Others:
+- Common Console Commands for debugging and cheating (still editing)
 
 ***
 
