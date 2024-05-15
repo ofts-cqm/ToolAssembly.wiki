@@ -20,7 +20,7 @@ This mod adds a <strike>Swiss Army Knife</strike> wand that can transform to eve
 
 ## Modified Vanilla Features:
 - New items sell in [Adventure's Guild](https://github.com/ofts-cqm/ToolAssembly/wiki/Adventure's-Guild)^
-- New decoration of Wizard Shop* (still editing)
+- [New decoration of Wizard Tower](https://github.com/ofts-cqm/ToolAssembly/wiki/Redecoration-of-Wizard-Tower)* 
 
 ## Settings:
 - Key binds (still editing)
@@ -29,6 +29,7 @@ This mod adds a <strike>Swiss Army Knife</strike> wand that can transform to eve
 
 ## Others:
 - Common Console Commands for debugging and cheating (still editing)
+- [A guide of what should I do if I lost my tools](https://www.nexusmods.com/stardewvalley/mods/23872/?tab=forum&topic_id=14101610)
 
 ***
 
